@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>원주 의료기관 지도</title>
-  <meta name="description" content="건강보험심사평가원 병원정보(2026.9.30. 기준)로 만든 원주시 의료기관 지도 – 종별·진료과목 필터">
+  <meta name="description" content="건강보험심사평가원 병원정보(2026.9.30. 기준)로 만든 원주시 의료기관 지도 – 종별·진료과목·지역 필터, 내 위치 주변 보기">
   <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
   <link rel="stylesheet" href="vendor/markercluster/MarkerCluster.css">
   <link rel="stylesheet" href="vendor/markercluster/MarkerCluster.Default.css">
@@ -29,6 +29,16 @@
           <span class="field-label">진료과목</span>
           <select id="subject"></select>
         </label>
+
+        <label class="field">
+          <span class="field-label">지역(읍·면·동, 주소 기준)</span>
+          <select id="region"></select>
+        </label>
+
+        <div class="field near">
+          <button type="button" class="btn" id="near-me" aria-pressed="false">내 위치 주변 보기</button>
+          <span class="near-status" id="near-status" aria-live="polite">가까운 순으로 정렬합니다. 위치는 이 기기 안에서만 쓰이고 전송·저장되지 않습니다.</span>
+        </div>
 
         <fieldset class="field kinds">
           <legend class="field-label">종별 <button type="button" class="linkish" id="kind-all">전체</button> <button type="button" class="linkish" id="kind-none">해제</button></legend>
